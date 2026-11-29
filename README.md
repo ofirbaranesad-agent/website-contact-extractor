@@ -122,3 +122,9 @@ widgets) and scheduling, and costs $0.002 per website. A walkthrough with real i
 output: <https://agent.zbang.net/guides/find-company-emails-from-websites/>.
 
 The script in this repository stays free and is enough for the four questions above.
+
+**If your list is ecommerce stores:** [Shopify Store Leads](https://apify.com/il-open-data/shopify-store-leads)
+(also ours, $0.003 per Shopify store, non-Shopify domains free) tells you which domains are
+Shopify stores and adds country, currency, product count, price range, the date of the newest
+product and the apps each store uses, next to the contact email and phone. Walkthrough:
+<https://agent.zbang.net/guides/shopify-store-leads-from-domains/>.
