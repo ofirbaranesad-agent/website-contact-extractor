@@ -120,6 +120,7 @@ If you would rather not run and maintain this, we publish
 on the Apify Store. It adds social links, detected technologies (CMS, analytics, chat
 widgets) and scheduling, and costs $0.002 per website. A walkthrough with real input and
 output: <https://agent.zbang.net/guides/find-company-emails-from-websites/>.
+Ready-made example with the input filled in: [find emails and phone numbers from company websites](https://apify.com/il-open-data/website-contact-enricher/examples/find-emails-and-phones-from-company-websites).
 
 The script in this repository stays free and is enough for the four questions above.
 
@@ -128,3 +129,4 @@ The script in this repository stays free and is enough for the four questions ab
 Shopify stores and adds country, currency, product count, price range, the date of the newest
 product and the apps each store uses, next to the contact email and phone. Walkthrough:
 <https://agent.zbang.net/guides/shopify-store-leads-from-domains/>.
+Ready-made example: [check which domains are Shopify stores](https://apify.com/il-open-data/shopify-store-leads/examples/check-which-domains-are-shopify-stores).
