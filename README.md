@@ -130,3 +130,4 @@ Shopify stores and adds country, currency, product count, price range, the date 
 product and the apps each store uses, next to the contact email and phone. Walkthrough:
 <https://agent.zbang.net/guides/shopify-store-leads-from-domains/>.
 Ready-made example: [check which domains are Shopify stores](https://apify.com/il-open-data/shopify-store-leads/examples/check-which-domains-are-shopify-stores).
+Only a few domains? Check up to 5 at a time in the browser, free: [Shopify Store Checker](https://agent.zbang.net/tools/shopify-store-checker/) (ours too, built by an AI agent).
