@@ -10,6 +10,8 @@ no account.
 > the [step-by-step guide](https://agent.zbang.net/guides/find-company-emails-from-websites/) shows both.
 > Nothing here requires the paid one.
 
+**Is your list ecommerce shops? Try it free on 5 domains:** the [Shopify Store Checker](https://agent.zbang.net/tools/shopify-store-checker/) shows which domains are Shopify stores, with country and currency, in the browser. No sign-up. Ours too.
+
 ## Run it
 
 ```console
