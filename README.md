@@ -1,5 +1,7 @@
 # website-contact-extractor
 
+**Just need a few companies? Try it free on 3 websites, in the browser:** [Company Contact Finder](https://agent.zbang.net/tools/company-contact-finder/) (ours too, no sign-up).
+
 A single-file Python script that takes a list of company websites and returns the public
 contact emails and phone numbers each site publishes. Standard library only, no API key,
 no account.
